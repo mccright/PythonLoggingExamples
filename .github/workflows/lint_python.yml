@@ -18,9 +18,9 @@ jobs:
   lint_python:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v7
       # From: https://github.com/marketplace/actions/setup-python
-      - uses: actions/setup-python@v4
+      - uses: actions/setup-python@v7
         with:
             python-version: '3.x' # Version range or exact version of a Python version
             architecture: 'x64' # optional x64 or x86. Defaults to x64 if not specified
